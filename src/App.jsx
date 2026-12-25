@@ -1,5 +1,5 @@
 import { useContext, useEffect, useState } from 'react';
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { HashRouter, Routes, Route, Link } from 'react-router-dom';
 import Home from "./pages/Home.jsx";
 import UserProfile from './pages/UserProfile.jsx';
 import Bookmarks from './pages/Bookmarks';
@@ -37,7 +37,7 @@ function App() {
 
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div className="min-h-screen bg-slate-100 text-slate-900 dark:bg-slate-900 dark:text-white">
         <nav className="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 px-6 py-4 flex items-center justify-between">
           <Link to="/" className='text-xl font-bold text-sky-400'>
@@ -62,7 +62,7 @@ function App() {
           </Routes>
         </main>
       </div>
-    </BrowserRouter >
+    </HashRouter >
 
   )
 }
