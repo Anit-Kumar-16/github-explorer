@@ -1,16 +1,27 @@
-# React + Vite
+# GitHub Explorer & Bookmark Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**[Live Demo →](https://anit-kumar-16.github.io/github-explorer/)**
 
-Currently, two official plugins are available:
+A responsive React web app to search any GitHub developer, inspect their public repositories with live language filtering and sorting, bookmark profiles locally, and toggle between Light and Dark mode.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Live GitHub Search** — Search any GitHub username with an auto-focused input (`useRef`) and quick-try shortcuts.
+- **Profile & Repositories** — Parallel API fetching (`Promise.all`) for user stats and repositories, with `404` (user not found) and `403` (API rate limit) error handling.
+- **Language Filter & Sort** — Dynamically filter repositories by programming language (`Set`) and sort by Recently Updated or Most Stars.
+- **Persistent Bookmarks** — Save and remove developers with a live navbar counter synced to `localStorage`.
+- **Dark / Light Mode** — Global theme switcher built with React `useContext` and Tailwind CSS v4 `dark:` variants, persisted in `localStorage`.
 
-## React Compiler
+## Tech Stack
+- **Frontend:** React, Vite
+- **Routing:** React Router (`HashRouter`)
+- **Styling:** Tailwind CSS v4
+- **Data:** GitHub REST API
+- **Deployment:** GitHub Pages (GitHub Actions)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run Locally
+```bash
+git clone [https://github.com/Anit-Kumar-16/github-explorer.git](https://github.com/Anit-Kumar-16/github-explorer.git)
+cd github-explorer
+npm install
+npm run dev
+```
