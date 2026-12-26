@@ -44,8 +44,8 @@ function Home(){
             <div className="mt-6 flex justify-center gap-3 text-sm text-slate-400">
                 <span>Try:</span>
                 <Link to="/user/torvalds" className="text-sky-400 hover:underline">torvalds</Link>
-                <Link to="/user/hiteshchoudary" className="text-sky-400 hover:underline">hiteshchoudary</Link>
                 <Link to="/user/Anit-Kumar-16" className="text-sky-400 hover:underline">Anit-Kumar-16</Link>
+                <Link to="/user/google" className="text-sky-400 hover:underline">google</Link>
             </div>
         </div>
     )
